@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Sign Up Page</title>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		/>
+	</head>
+	<body>
+		<main class="main-ctn">
+			<div class="sub-ctn">
+				<div class="right-ctn">
+					<div class="up-section">
+						<div class="logo-ctn">
+							<img src="logo-page.svg" alt="Bookverse Logo" />
+							<span>Bookverse</span>
+						</div>
+						<div class="text-section">
+							<h1>Explore the World with <span>BOOKS</span></h1>
+						</div>
+					</div>
+					<div class="down-section">
+						<img
+							src="book-illustration.png"
+							alt="Person reading a book"
+						/>
+					</div>
+				</div>
+				<div class="left-ctn">
+					<div class="form-main-ctn">
+						<div class="top-text-ctn">
+							<h2 class="h2-txt">Create an Account</h2>
+							<p class="p-txt">
+								PLease fill this form to create an account
+							</p>
+						</div>
+						<form class="form-sub-ctn">
+							<label for="fullname">
+								Full Name <span class="required">*</span>
+
+								<div class="input-ctn">
+									<i class="fa-regular fa-user"></i>
+									<input
+										type="text"
+										id="fullname"
+										name="fullname"
+										placeholder="Enter your full name"
+										autocomplete="name"
+										required
+									/>
+								</div>
+							</label>
+
+							<label for="email">
+								Email Address <span class="required">*</span>
+								<div class="input-ctn">
+									<i class="fa-regular fa-envelope"></i>
+									<input
+										type="email"
+										name="email"
+										id="email"
+										placeholder="Enter your email address"
+										autocomplete="email"
+										required
+									/>
+								</div>
+							</label>
+
+							<label for="username">
+								Username <span class="required">*</span>
+								<div class="input-ctn">
+									<i class="fa-regular fa-at"></i>
+									<input
+										type="text"
+										name="username"
+										id="username"
+										placeholder="Choose a username"
+										autocomplete="email"
+										required
+									/></div
+							></label>
+
+							<label for="password">
+								Password<span class="required">*</span>
+								<div class="input-ctn">
+									<i class="fa-regular fa-lock"></i>
+									<input
+										type="password"
+										name="password"
+										placeholder="Enter your password"
+										autocomplete="new-password"
+										required
+									/>
+									<i
+										class="fa-regular fa-eye password-eye"
+									></i>
+								</div>
+							</label>
+
+							<div class="condition-ctn">
+								<input
+									type="checkbox"
+									name="agree-condition"
+									id="agree-condition"
+									required
+								/>
+								<label for="agree-condition">
+									By signing up, I agree to the
+									<a href="privacy-policy.html"
+										>Privacy Policy</a
+									>
+									and
+									<a href="terms.html">Terms of Use.</a>
+								</label>
+							</div>
+
+							<div class="btn-ctn">
+								<div class="top-btn-ctn">
+
+									<button type="button" class="signup">
+										Sign Up
+                                        <i class="fa-solid fa-arrow-bracket"></i>
+									</button>
+
+									<button type="button" class="signup">
+										Login
+                                        <i class="fa-solid fa-right-to-bracket"></i>
+									</button>
+
+								</div>
+
+								<div class="bottom-btn-ctn">
+                                    <span> Or connect with</span>
+									<button type="button" class="goggle-btn">
+                                        <i class="fa-brands fa-google"></i>
+										Continue with Google
+									</button>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</main>
+	</body>
+</html>
