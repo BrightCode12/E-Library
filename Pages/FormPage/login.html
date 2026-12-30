@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>LOGIN PAGE</title>
+		<link rel="stylesheet" href="signUp.css" />
+		<link rel="stylesheet" href="login.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		/>
+	</head>
+	<body>
+		<main class="main-ctn">
+			<div class="sub-ctn">
+				<div class="right-ctn">
+					<div class="up-section">
+						<div class="logo-ctn">
+							<img src="/img/logo-page.svg" alt="Bookverse Logo" />
+							<span>Bookverse</span>
+						</div>
+						<div class="text-section">
+							<h1>Welcome <span>Back!</span></h1>
+							<p>
+								Nice to see you again. Sign in to your account
+							</p>
+						</div>
+					</div>
+					<div class="down-section">
+						<img
+							class="book-illustration"
+							src="/img/book-illustration-female.jpeg"
+							alt="Person reading a book"
+						/>
+					</div>
+				</div>
+				<div class="left-ctn">
+					<div class="form-main-ctn">
+						<div class="top-text-ctn">
+							<h2 class="h2-txt">Hello! Welcome back.</h2>
+							<p class="p-txt">
+								Login with the data you entered during
+								registration.
+							</p>
+						</div>
+						<form class="form-sub-ctn">
+							<label for="email">
+								<span class="required">Email Address </span>
+								<div class="input-ctn">
+									<i class="fa-solid fa-envelope"></i>
+									<input
+										type="email"
+										name="email"
+										id="email"
+										placeholder="Enter your email address"
+										autocomplete="email"
+										required
+									/>
+								</div>
+							</label>
+
+							<label for="password">
+								<span class="required">Password</span>
+								<div class="input-ctn">
+									<i class="fa-solid fa-lock"></i>
+									<input
+										type="password"
+										name="password"
+										placeholder="Enter your password"
+										autocomplete="new-password"
+										required
+									/>
+									<i class="fa-solid fa-eye password-eye"></i>
+								</div>
+							</label>
+							<div class="btn-ctn">
+								<div class="top-btn-ctn">
+									<button type="button" class="login signup">
+										Login
+										<i
+											class="fa-solid fa-right-to-bracket"
+										></i>
+									</button>
+								</div>
+
+								<div class="bottom-btn-ctn">
+									<span> Or connect with</span>
+									<button type="button" class="google-btn">
+										<i
+											class="fa-brands fa-google"
+											aria-hidden="true"
+										></i>
+										<span>Continue with Google</span>
+									</button>
+
+									<p class="auth-switch">
+										Don&apos;t have an account?
+										<a href="Signup.html">Register</a>
+									</p>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</main>
+	</body>
+</html>

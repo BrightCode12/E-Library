@@ -1,0 +1,242 @@
+.right-ctn {
+	display: flex;
+	flex-direction: column;
+	padding: 30px;
+	color: var(--white);
+	background:
+		/* Top-right soft pink/magenta glow */
+		radial-gradient(
+			circle at 88% 12%,
+			rgba(255, 130, 195, 0.28) 0%,
+			rgba(155, 85, 210, 0.12) 28%,
+			transparent 55%
+		),
+		/* Bottom-left warm peach/pink ribbon glow */
+		radial-gradient(
+			ellipse 75% 40% at 22% 72%,
+			rgba(255, 145, 165, 0.24) 0%,
+			rgba(140, 75, 195, 0.15) 45%,
+			transparent 70%
+		),
+		/* Deep indigo-to-purple base gradient */
+		linear-gradient(
+			155deg,
+			#16123a 0%,
+			#251b58 42%,
+			#362879 72%,
+			#211852 100%
+		);
+	border-radius: 12px;
+	overflow: hidden;
+	position: relative;
+	isolation: isolate;
+}
+
+/* Upper-right large sweeping arc with subtle pink rim glow */
+.right-ctn::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	width: 420px;
+	height: 420px;
+	border-radius: 50%;
+	border: 1px solid rgba(255, 175, 220, 0.22);
+	box-shadow: 0 0 28px rgba(255, 130, 190, 0.15), inset 0 0 24px rgba(175, 100, 235, 0.1);
+	background: radial-gradient(
+		circle at 30% 30%,
+		rgba(185, 105, 235, 0.08),
+		transparent 65%
+	);
+	right: -190px;
+	top: -120px;
+	pointer-events: none;
+}
+
+/* Lower-left soft luminous wave arc */
+.right-ctn::after {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	width: 520px;
+	height: 360px;
+	border-radius: 50%;
+	border: 1px solid rgba(255, 160, 200, 0.2);
+	box-shadow: 0 -4px 24px rgba(255, 130, 175, 0.16);
+	background: radial-gradient(
+		ellipse at 50% 20%,
+		rgba(255, 145, 185, 0.1),
+		rgba(120, 75, 205, 0.06) 50%,
+		transparent 75%
+	);
+	left: -140px;
+	bottom: -180px;
+	transform: rotate(-14deg);
+	pointer-events: none;
+}
+.text-section {
+	max-width: 420px;
+	color: #ffffff;
+}
+
+.text-section h1 {
+	font-size: clamp(32px, 3.6vw, 44px);
+	font-weight: 800;
+	line-height: 1.12;
+	letter-spacing: -0.03em;
+	margin: 0 0 14px;
+}
+
+.text-section h1 span {
+	color: #ff9b83; /* matches the warm coral accent in your reference screens */
+}
+
+.text-section p {
+	font-size: clamp(15px, 1.25vw, 18px);
+	font-weight: 400;
+	line-height: 1.55;
+	color: rgba(255, 255, 255, 0.86);
+	margin: 0;
+}
+
+.top-text-ctn {
+	margin-bottom: 24px;
+}
+
+.top-text-ctn .h2-txt {
+	font-size: clamp(24px, 2.2vw, 30px);
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: -0.02em;
+	color: #111827;
+	margin: 0 0 6px;
+}
+
+.top-text-ctn .p-txt {
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.5;
+	color: #6b7280;
+	margin: 0;
+}
+
+.auth-switch {
+	margin: 18px 0 0;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 1.5;
+	color: #6b7280;
+	text-align: center;
+}
+
+.auth-switch a {
+	margin-left: 4px;
+	color: #ff7f61;
+	font-weight: 600;
+	text-decoration: none;
+	border-bottom: 1.5px solid transparent;
+	transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.auth-switch a:hover,
+.auth-switch a:focus-visible {
+	color: #e86648;
+	border-bottom-color: currentColor;
+	outline: none;
+}
+
+.google-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	width: 100%;
+	padding: 12px 18px;
+	border: 1.5px solid #e5e7eb;
+	border-radius: 12px;
+	background: #ffffff;
+	color: #1f2937;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.google-btn .fa-google {
+	font-size: 17px;
+	background: conic-gradient(
+		from -45deg,
+		#4285f4 0deg 95deg,
+		#34a853 95deg 185deg,
+		#fbbc05 185deg 275deg,
+		#ea4335 275deg 360deg
+	);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	-webkit-text-fill-color: transparent;
+	transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.google-btn:hover {
+	background: #fafafa;
+	border-color: #d1d5db;
+	box-shadow: 0 6px 16px rgba(17, 24, 39, 0.06);
+	transform: translateY(-1px);
+}
+
+.google-btn:hover .fa-google {
+	transform: scale(1.08);
+	filter: saturate(1.12);
+}
+
+.google-btn:active {
+	transform: translateY(0);
+	box-shadow: none;
+}
+
+.google-btn:focus-visible {
+	outline: 2px solid #4285f4;
+	outline-offset: 2px;
+}
+
+.top-btn-ctn .signup:nth-child(2) {
+	background: white;
+	color: var(--primary);
+	border: 1px solid var(--border);
+	box-shadow: none;
+}
+
+.top-btn-ctn .signup:nth-child(2):hover {
+	background: #f7f6ff;
+	border-color: var(--primary-light);
+}
+
+.signup {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	width: 100%;
+	padding: 13px 20px;
+	border: none;
+	border-radius: 12px;
+	background: linear-gradient(135deg, #ff9b83 0%, #ff7f61 100%);
+	color: #ffffff;
+	font-size: 15px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	transition: transform 0.16s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+
+.signup:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 8px 20px rgba(255, 127, 97, 0.35);
+	filter: brightness(1.03);
+}
+
+.signup:active {
+	transform: translateY(0);
+	box-shadow: 0 3px 10px rgba(255, 127, 97, 0.25);
+}

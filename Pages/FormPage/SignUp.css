@@ -1,6 +1,4 @@
-/* =================================
-   1. GLOBAL STYLES
-================================= */
+/* ================================= GLOBAL STYLES================================= */
 
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
@@ -35,9 +33,7 @@ input {
 	font: inherit;
 }
 
-/* =================================
-   2. MAIN CONTAINER
-================================= */
+/* ================================= MAIN CONTAINER ================================= */
 
 .main-ctn {
 	width: 100%;
@@ -57,10 +53,7 @@ input {
 	overflow: hidden;
 }
 
-/* =================================
-   3. RIGHT CONTAINER
-   PROMOTIONAL SECTION
-================================= */
+/* ================================= RIGHT CONTAINER PROMOTIONAL SECTION ================================= */
 
 .right-ctn {
 	display: flex;
@@ -104,9 +97,7 @@ input {
 	bottom: 40px;
 }
 
-/* =================================
-   4. LOGO SECTION
-================================= */
+/* ================================= LOGO SECTION ================================= */
 
 .up-section {
 	display: flex;
@@ -133,9 +124,7 @@ input {
 	letter-spacing: -0.5px;
 }
 
-/* =================================
-   5. PROMOTIONAL TEXT
-================================= */
+/* ================================= PROMOTIONAL TEXT ================================= */
 
 .text-section {
 	max-width: 420px;
@@ -152,9 +141,7 @@ input {
 	color: #ff9b83;
 }
 
-/* =================================
-   6. ILLUSTRATION SECTION
-================================= */
+/* ================================= ILLUSTRATION SECTION ================================= */
 
 .down-section {
 	flex: 1;
@@ -210,10 +197,7 @@ input {
 }
 
 
-/* =================================
-   7. LEFT CONTAINER
-   SIGN UP FORM
-================================= */
+/* ================================= LEFT CONTAINER SIGN UP FORM ================================= */
 
 .left-ctn {
 	display: flex;
@@ -228,9 +212,7 @@ input {
 	max-width: 430px;
 }
 
-/* =================================
-   8. FORM HEADING
-================================= */
+/* ================================= FORM HEADING ================================= */
 
 .top-text-ctn {
 	margin-bottom: 27px;
@@ -250,9 +232,7 @@ input {
 	line-height: 1.6;
 }
 
-/* =================================
-   9. FORM INPUTS
-================================= */
+/* ================================= FORM INPUTS ================================= */
 
 .form-sub-ctn {
 	display: flex;
@@ -271,6 +251,7 @@ input {
 
 .required {
 	color: #ef5555;
+    font-weight: bolder;
 }
 
 /* Input wrapper */
@@ -332,9 +313,7 @@ input {
 	color: var(--primary);
 }
 
-/* =================================
-   10. TERMS AND CONDITIONS
-================================= */
+/* ================================= TERMS AND CONDITIONS ================================= */
 
 .condition-ctn {
 	display: flex;
@@ -367,9 +346,7 @@ input {
 	text-decoration: underline;
 }
 
-/* =================================
-   11. BUTTON CONTAINER
-================================= */
+/* ================================= 11. BUTTON CONTAINER ================================= */
 
 .btn-ctn {
 	display: flex;
@@ -422,21 +399,8 @@ input {
 
 /* Login button */
 
-.top-btn-ctn .signup:nth-child(2) {
-	background: white;
-	color: var(--primary);
-	border: 1px solid var(--border);
-	box-shadow: none;
-}
 
-.top-btn-ctn .signup:nth-child(2):hover {
-	background: #f7f6ff;
-	border-color: var(--primary-light);
-}
-
-/* =================================
-   12. GOOGLE BUTTON
-================================= */
+/* ================================= GOOGLE BUTTON ================================= */
 
 .bottom-btn-ctn {
 	display: flex;
@@ -483,9 +447,7 @@ input {
 	font-size: 25px;
 }
 
-/* =================================
-   13. RESPONSIVE DESIGN
-================================= */
+/* ================================= RESPONSIVE DESIGN ================================= */
 
 @media (max-width: 850px) {
 	.sub-ctn {

@@ -3,7 +3,8 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Sign Up Page</title>
+		<title>SIGNUP PAGE</title>
+		<link rel="stylesheet" href="login.css">
 		<link rel="stylesheet" href="signUp.css">
 		<link
 			rel="stylesheet"
@@ -16,7 +17,7 @@
 				<div class="right-ctn">
 					<div class="up-section">
 						<div class="logo-ctn">
-							<img src="logo-page.svg" alt="Bookverse Logo" />
+							<img src="/img/logo-page.svg" alt="Bookverse Logo" />
 							<span>Bookverse</span>
 						</div>
 						<div class="text-section">
@@ -25,7 +26,7 @@
 					</div>
 					<div class="down-section">
 						<img class="book-illustration"
-							src="book-illustration.jpeg"
+							src="/img/book-illustration.jpeg"
 							alt="Person reading a book"
 						/>
 					</div>
@@ -40,7 +41,7 @@
 						</div>
 						<form class="form-sub-ctn">
 							<label for="fullname">
-								Full Name <span class="required">*</span>
+								 <span class="required">Full Name</span>
 
 								<div class="input-ctn">
 									<i class="fa-solid fa-user"></i>
@@ -56,7 +57,7 @@
 							</label>
 
 							<label for="email">
-								Email Address <span class="required">*</span>
+								 <span class="required">Email Address</span>
 								<div class="input-ctn">
 									<i class="fa-solid fa-envelope"></i>
 									<input
@@ -71,7 +72,8 @@
 							</label>
 
 							<label for="username">
-								Username <span class="required">*</span>
+
+								 <span class="required">Username</span>
 								<div class="input-ctn">
 									<i class="fa-solid fa-at"></i>
 									<input
@@ -85,7 +87,7 @@
 							></label>
 
 							<label for="password">
-								Password<span class="required">*</span>
+								<span class="required">Password</span>
 								<div class="input-ctn">
 									<i class="fa-solid fa-lock"></i>
 									<input
@@ -125,21 +127,18 @@
 										Sign Up
                                         <i class="fa-solid fa-arrow-right"></i>
 									</button>
-
-									<button type="button" class="signup">
+                                    
+									<a  href="Login.html" class="signup login" >
 										Login
                                         <i class="fa-solid fa-right-to-bracket"></i>
-									</button>
+									</a>
 
 								</div>
 
-								<div class="bottom-btn-ctn">
-                                    <span> Or connect with</span>
-									<button type="button" class="goggle-btn">
-                                        <i class="fa-brands fa-google"></i>
-										Continue with Google
-									</button>
-								</div>
+								<button type="button" class="google-btn">
+									<i class="fa-brands fa-google" aria-hidden="true"></i>
+									<span>Continue with Google</span>
+								</button>
 							</div>
 						</form>
 					</div>
