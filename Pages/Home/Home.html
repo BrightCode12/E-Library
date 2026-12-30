@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Home Page</title>
+		<link rel="stylesheet" href="Home.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+		/>
+	</head>
+	<body>
+		<header class="top-nav-bar">
+			<div class="logo-section">
+				<img src="" alt="" />
+				<h1>Bookverse Library</h1>
+			</div>
+			<div class="current-page">
+				<h1>Home</h1>
+			</div>
+			<form class="search-form" id="search-form" role="search">
+				<label class="visually-hidden" for="search-input">
+					Search books by title or author
+				</label>
+				<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+				<input
+					type="search"
+					name="search"
+					id="search-input"
+					placeholder="Search by title or author"
+					autocomplete="off"
+				/>
+				<button type="submit" aria-label="Search books">
+					<i class="fa-solid fa-arrow-right"></i>
+				</button>
+			</form>
+		</header>
+		<main>
+			<div class="right-section">
+				<div class="top-right-ctn">
+					<h2>Library</h2>
+					<div class="home">
+						<i></i>
+						<span>Homepage</span>
+					</div>
+					<div class="dash">
+						<i></i>
+						<span>Dashboard</span>
+					</div>
+					<div class="borrow">
+						<i></i>
+						<span>Borrow</span>
+					</div>
+				</div>
+				<div class="bottom-right-ctn">
+					<h2>Account</h2>
+					<div class="profile">
+						<i></i>
+						<span>Profile</span>
+					</div>
+				</div>
+				<div class="settings">
+					<i></i>
+					<span>Settings</span>
+				</div>
+				<div class="profile-ctn">
+					<div class="img-ctn">
+						<img src="" alt="" />
+					</div>
+					<h3 class="name"></h3>
+					<p class="status"></p>
+				</div>
+			</div>
+			<div class="left-section">
+				<div class="top-ctn">
+					<div class="hero-section">
+						<div>
+							<div class="text-section">
+								<p class="top-txt">The Reading Room</p>
+								<div class="middle-txt">
+									Find your next chapter.
+								</div>
+								<p class="bottom-txt">
+									Borrow a book, pick up where you left off,
+									and make a little more time for reading.
+								</p>
+								<button type="button" id="Explore-self">
+									Explore the shelves
+								</button>
+							</div>
+							<div class="picture-section"></div>
+						</div>
+					</div>
+					<div class="collection">
+						<p>The collection</p>
+						<h2>Browse the shelves</h2>
+						<div class="selection-section">
+							<p></p>
+							<div class="selection-box">
+								<span>Non-Fiction</span>
+								<span>Fiction</span>
+								<span>Motivation</span>
+								<span>Education</span>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="books-ctn"></div>
+			</div>
+		</main>
+		<script type="module" src=""></script>
+	</body>
+</html>
