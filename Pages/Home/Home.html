@@ -3,22 +3,38 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Home Page</title>
-		<link rel="stylesheet" href="Home.css" />
+		<meta
+			name="description"
+			content="Browse the Bookverse Library collection and discover your next read."
+		/>
+		<title>Bookverse Library | Home</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+			rel="stylesheet"
+		/>
 		<link
 			rel="stylesheet"
 			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 		/>
+		<link rel="stylesheet" href="/Home.css" />
+		<script src="Home.js" defer></script>
 	</head>
 	<body>
-		<header class="top-nav-bar">
-			<div class="logo-section">
-				<img src="" alt="" />
-				<h1>Bookverse Library</h1>
-			</div>
-			<div class="current-page">
+		<header class="topbar">
+			<a class="brand" href="#home" aria-label="Bookverse Library home">
+				<span class="brand-mark" aria-hidden="true">
+					<img class="book-logo" src="/img/logo-page.svg" alt="Logo image" />
+				</span>
+				<span class="brand-name">Bookverse Library</span>
+			</a>
+
+			<div class="page-heading">
+				<p class="eyebrow">Your personal reading space</p>
 				<h1>Home</h1>
 			</div>
+
 			<form class="search-form" id="search-form" role="search">
 				<label class="visually-hidden" for="search-input">
 					Search books by title or author
@@ -32,83 +48,283 @@
 					autocomplete="off"
 				/>
 				<button type="submit" aria-label="Search books">
-					<i class="fa-solid fa-arrow-right"></i>
+					<i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
 				</button>
 			</form>
 		</header>
-		<main>
-			<div class="right-section">
-				<div class="top-right-ctn">
-					<h2>Library</h2>
-					<div class="home">
-						<i></i>
-						<span>Homepage</span>
-					</div>
-					<div class="dash">
-						<i></i>
-						<span>Dashboard</span>
-					</div>
-					<div class="borrow">
-						<i></i>
-						<span>Borrow</span>
-					</div>
+
+		<div class="app-layout" id="home">
+			<aside class="sidebar" aria-label="Main sidebar">
+				<div class="sidebar-content">
+					<section
+						class="nav-group"
+						aria-labelledby="library-nav-title"
+					>
+						<h2 class="nav-group-title" id="library-nav-title">
+							Library
+						</h2>
+						<nav
+							class="sidebar-nav"
+							aria-label="Library navigation"
+						>
+							<a
+								class="nav-link is-active"
+								href="#home"
+								aria-current="page"
+							>
+								<i
+									class="fa-solid fa-house"
+									aria-hidden="true"
+								></i>
+								<span>Homepage</span>
+							</a>
+							<a
+								class="nav-link"
+								href="#dashboard"
+								data-placeholder="Dashboard"
+							>
+								<i
+									class="fa-solid fa-table-columns"
+									aria-hidden="true"
+								></i>
+								<span>Dashboard</span>
+							</a>
+							<a
+								class="nav-link"
+								href="#borrow"
+								data-placeholder="Borrow"
+							>
+								<i
+									class="fa-solid fa-book-bookmark"
+									aria-hidden="true"
+								></i>
+								<span>Borrow</span>
+							</a>
+						</nav>
+					</section>
+
+					<section
+						class="nav-group account-group"
+						aria-labelledby="account-nav-title"
+					>
+						<h2 class="nav-group-title" id="account-nav-title">
+							Account
+						</h2>
+						<nav
+							class="sidebar-nav"
+							aria-label="Account navigation"
+						>
+							<a
+								class="nav-link"
+								href="#profile"
+								data-placeholder="Profile"
+							>
+								<i
+									class="fa-regular fa-user"
+									aria-hidden="true"
+								></i>
+								<span>Profile</span>
+							</a>
+							<a
+								class="nav-link"
+								href="#settings"
+								data-placeholder="Settings"
+							>
+								<i
+									class="fa-solid fa-sliders"
+									aria-hidden="true"
+								></i>
+								<span>Settings</span>
+							</a>
+						</nav>
+					</section>
 				</div>
-				<div class="bottom-right-ctn">
-					<h2>Account</h2>
-					<div class="profile">
-						<i></i>
-						<span>Profile</span>
+
+				<div class="sidebar-profile">
+					<div class="avatar" aria-hidden="true">F</div>
+					<div class="profile-copy">
+						<strong>Faith</strong>
+						<span>Library member</span>
 					</div>
+					<button
+						class="profile-menu"
+						type="button"
+						aria-label="Profile options"
+						data-toast="Profile options are not connected yet."
+					>
+						<i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+					</button>
 				</div>
-				<div class="settings">
-					<i></i>
-					<span>Settings</span>
-				</div>
-				<div class="profile-ctn">
-					<div class="img-ctn">
-						<img src="" alt="" />
+			</aside>
+
+			<main class="main-content">
+				<section class="hero" aria-labelledby="hero-title">
+					<div class="hero-copy">
+						<p class="hero-kicker">
+							The reading room <span>·</span> Issue 01
+						</p>
+						<h2 id="hero-title">Find your next chapter.</h2>
+						<p class="hero-description">
+							Borrow a book, pick up where you left off, and make
+							a little more time for reading.
+						</p>
+						<a class="primary-button" href="#collection">
+							Explore the shelves
+							<i
+								class="fa-solid fa-arrow-down"
+								aria-hidden="true"
+							></i>
+						</a>
 					</div>
-					<h3 class="name"></h3>
-					<p class="status"></p>
-				</div>
-			</div>
-			<div class="left-section">
-				<div class="top-ctn">
-					<div class="hero-section">
+
+					<div class="hero-feature" aria-label="Featured books">
+						<div class="feature-topline">
+							<span>Curated for curious minds</span>
+							<span>Editor's picks</span>
+						</div>
+						<div class="feature-books">
+							<div
+								class="feature-cover feature-cover-back feature-cover-muscle is-fallback"
+							>
+								<img
+									src="/img/muscle-img.jpg"
+									alt="Muscle book cover"
+									loading="lazy"
+								/>
+								<span class="cover-fallback">MUSCLE</span>
+							</div>
+							<div
+								class="feature-cover feature-cover-middle is-fallback"
+							>
+								<img
+									src="/img/Happiness-bye-design.jpg"
+									alt="Happiness by Design book cover"
+									loading="lazy"
+								/>
+								<span class="cover-fallback"
+									>Happiness<br />by Design</span
+								>
+							</div>
+							<div
+								class="feature-cover feature-cover-front is-fallback"
+							>
+								<img
+									src="/img/Atomic-Habit-image.jpg"
+									alt="Atomic Habits book cover"
+									loading="lazy"
+								/>
+								<span class="cover-fallback"
+									>Atomic<br />Habits</span
+								>
+							</div>
+						</div>
+						<p class="feature-caption">
+							The featured shelf <span>/</span> three picks
+						</p>
+					</div>
+				</section>
+
+				<section
+					class="collection"
+					id="collection"
+					aria-labelledby="collection-title"
+				>
+					<div class="section-heading">
 						<div>
-							<div class="text-section">
-								<p class="top-txt">The Reading Room</p>
-								<div class="middle-txt">
-									Find your next chapter.
-								</div>
-								<p class="bottom-txt">
-									Borrow a book, pick up where you left off,
-									and make a little more time for reading.
-								</p>
-								<button type="button" id="Explore-self">
-									Explore the shelves
-								</button>
-							</div>
-							<div class="picture-section"></div>
+							<p class="section-kicker">
+								01 <span>/</span> The collection
+							</p>
+							<h2 id="collection-title">Browse the shelves</h2>
+							<p class="section-description">
+								A handpicked collection from across the library.
+							</p>
+						</div>
+						<div class="collection-meta">
+							<span class="book-count" id="book-count"
+								>8 titles</span
+							>
+							<button
+								class="policy-button"
+								type="button"
+								data-toast="Library policies will be available here soon."
+							>
+								Library policies
+								<i
+									class="fa-solid fa-arrow-up-right-from-square"
+									aria-hidden="true"
+								></i>
+							</button>
 						</div>
 					</div>
-					<div class="collection">
-						<p>The collection</p>
-						<h2>Browse the shelves</h2>
-						<div class="selection-section">
-							<p></p>
-							<div class="selection-box">
-								<span>Non-Fiction</span>
-								<span>Fiction</span>
-								<span>Motivation</span>
-								<span>Education</span>
-							</div>
+
+					<div
+						class="filter-row"
+						aria-label="Filter books by category"
+					>
+						<div class="filter-list" id="filter-list">
+							<button
+								class="filter-button is-selected"
+								type="button"
+								data-filter="all"
+								aria-pressed="true"
+							>
+								All titles
+							</button>
+							<button
+								class="filter-button"
+								type="button"
+								data-filter="non-fiction"
+								aria-pressed="false"
+							>
+								Non-fiction
+							</button>
+							<button
+								class="filter-button"
+								type="button"
+								data-filter="fiction"
+								aria-pressed="false"
+							>
+								Fiction
+							</button>
+							<button
+								class="filter-button"
+								type="button"
+								data-filter="motivation"
+								aria-pressed="false"
+							>
+								Motivation
+							</button>
+							<button
+								class="filter-button"
+								type="button"
+								data-filter="education"
+								aria-pressed="false"
+							>
+								Education
+							</button>
 						</div>
+						<p
+							class="results-label"
+							id="results-label"
+							aria-live="polite"
+						>
+							Showing all books
+						</p>
 					</div>
-				</div>
-				<div class="books-ctn"></div>
-			</div>
-		</main>
-		<script type="module" src=""></script>
+
+					<div
+						class="book-grid"
+						id="book-grid"
+						aria-live="polite"
+					></div>
+					<p class="empty-state" id="empty-state" hidden>
+						No books match your search. Try another title, author,
+						or category.
+					</p>
+				</section>
+			</main>
+		</div>
+
+		<div class="toast" id="toast" role="status" aria-live="polite"></div>
 	</body>
 </html>
