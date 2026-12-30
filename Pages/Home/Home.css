@@ -141,7 +141,8 @@ input:focus-visible {
 	align-items: center;
 	min-width: 0;
 	height: 38px;
-	border: 1px solid var(--line-dark);
+	border: 1px solid black;
+	border-radius: 12px;
 	background: #fffefa;
 }
 
@@ -149,6 +150,7 @@ input:focus-visible {
 	padding: 0 10px;
 	color: var(--muted);
 	font-size: 12px;
+	border-radius: 12px;
 }
 
 .search-form input {
@@ -181,6 +183,9 @@ input:focus-visible {
 .search-form button:hover {
 	background: var(--green);
 }
+#sub-btn{
+	border-radius: 12px;
+}
 
 .app-layout {
 	display: grid;
@@ -200,7 +205,6 @@ input:focus-visible {
 	justify-content: space-between;
 	align-self: start;
 	min-height: calc(100vh - 100px);
-	border: 1px solid var(--line-dark);
 	background: var(--surface);
 	box-shadow: var(--shadow);
 }
@@ -272,7 +276,6 @@ input:focus-visible {
 	gap: 9px;
 	min-height: 68px;
 	padding: 11px;
-	border-top: 1px solid var(--line-dark);
 	background: #f0ede5;
 }
 
@@ -282,7 +285,6 @@ input:focus-visible {
 	place-items: center;
 	width: 32px;
 	height: 32px;
-	border: 1px solid #928777;
 	border-radius: 50%;
 	background: #d7c3b6;
 	color: #483b35;
@@ -323,7 +325,6 @@ input:focus-visible {
 	gap: 12px;
 	min-height: 280px;
 	padding: 13px;
-	border: 1px solid #706a6f;
 	background: var(--plum);
 	box-shadow: 0 4px 0 rgb(48 36 55 / 12%);
 }
@@ -332,7 +333,6 @@ input:focus-visible {
 .hero-feature {
 	position: relative;
 	min-width: 0;
-	border: 1px solid var(--red);
 }
 
 .hero-copy {
@@ -348,7 +348,6 @@ input:focus-visible {
 .hero-feature::before {
 	position: absolute;
 	inset: 5px;
-	border: 1px solid rgb(159 48 69 / 42%);
 	content: "";
 	pointer-events: none;
 }
